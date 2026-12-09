@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es-AR"> 
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una Señal — Ensayo documental</title>
+  <meta name="description" content="Una Señal: me llegaron tus mensajes, espero los míos te lleguen pronto. Ensayo documental sobre el territorio, el fuego y el cuidado colectivo.">
+  <meta name="theme-color" content="#1c1c08">
+  <meta property="og:title" content="Una Señal — Ensayo documental">
+  <meta property="og:description" content="Me llegaron tus mensajes, espero los míos te lleguen pronto.">
+  <meta property="og:image" content="img/hero-1-ruta.jpg">
+  <link rel="preload" href="fonts/winky-rough-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ MENÚ ============ -->
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#nosotros" data-sec="nosotros">Nosotros</a>
+    <a href="#proyecto" data-sec="proyecto">Proyecto</a>
+    <a href="#contacto" data-sec="contacto">Contacto</a>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="inicio">
+    <div class="hero__slides" aria-hidden="true">
+      <img class="slide is-on" src="img/hero1.png" alt="" fetchpriority="high">
+      <img class="slide" src="img/hero2.png" alt="" loading="lazy">
+      <img class="slide" src="img/hero3.png" alt="" loading="lazy">
+      <img class="slide" src="img/hero4.png" alt="" loading="lazy">
+      <img class="slide" src="img/hero5.png" alt="" loading="lazy">
+      <img class="slide" src="img/hero6.png" alt="" loading="lazy">
+      <img class="slide" src="img/hero7.png" alt="" loading="lazy">
+      <img class="slide" src="img/hero8.png" alt="" loading="lazy">
+
+
+    </div>
+
+    <div class="hero__inner">
+      <h1 class="hero__logo">
+        <img src="img/logo-una-senal.png" alt="Una Señal" width="1916" height="1742">
+      </h1>
+
+      <div class="hero__bubbles">
+        <p class="bubble bubble--right">Me llegaron tus mensajes</p>
+        <p class="bubble bubble--left bubble--offset">Espero los míos te lleguen pronto</p>
+        <a class="btn-sponsor btn-sponsor--hero" href="#contacto" data-interes="Me interesa ser sponsor">¡Quiero ser sponsor!</a>
+      </div>
+    </div>
+
+    <a class="hero__down" href="#nosotros" aria-label="Ir a la siguiente sección">
+      <svg viewBox="0 0 64 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3l30 22L62 3"/></svg>
+    </a>
+  </header>
+
+  <main>
+    <!-- ============ 01 NOSOTROS ============ -->
+    <section class="section section--dark" id="nosotros">
+      <p class="eyebrow"><span>01</span> Nosotros</p>
+      <div class="grid grid--about">
+
+        <img class="manda" src="img/mandasinfondo.png" alt="">
+
+        <!-- <h2 class="display">
+         <br>
+          <span class="o"></span>
+        </h2> -->
+        <div class="about">
+          <p class="lead"><span class="o up">Una Señal</span>, me llegaron tus mensajes, espero los míos te lleguen pronto.</p>
+          <p class="director">Dirigida y guionada por Nina Selene Ortega</p>
+         <!-- <p class="credits">
+            Cámara con drone: Velén Daniela<br>
+            Asistencia y colaboración: Gabriel Mendoza<br>
+            Diseño e identidad visual: Ghiorzi, Antonella; Irós, Dolores; Martinez Sivetti, Valentín.
+          </p> -->
+          
+          <p class="copy">Esta película fue realizada con imágenes, conversaciones y experiencias reunidas durante los incendios en Las Golondrinas (2021), Mallín Ahogado - El Bolsón (2025) y Epuyén - El Hoyo (2026).</p>
+          <div class="sponsor2">
+      
+              <a class="btn-sponsor" href="#contacto" data-interes="Me interesa ser sponsor">¡Quiero ser sponsor!</a>
+            
+          </div> 
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 PROYECTO ============ -->
+    <section class="section section--project" id="proyecto">
+      <div class="project__photo">
+        <img src="img/proyecto.png" alt="Una persona de espaldas, con una remera que dice «Somos más pueblo que milicos», junto a una camioneta" loading="lazy">
+        <p class="eyebrow eyebrow--onphoto"><span>02</span> Proyecto</p>
+      </div>
+      <div class="project__text">
+        <h2 class="title"><span class="o">Una película</span> sobre lo que nos pertenece y las formas en que nos acompañamos.</h2>
+        <p class="copy">Una Señal es un ensayo documental que se acerca a un territorio atravesado por el fuego y a las personas que lo habitan, lo salvan, lo cuidan y lo reconstruyen.</p>
+        <p class="copy">A través de imágenes cotidianas, conversaciones y vínculos, la película propone una mirada íntima sobre las formas de organización comunitaria, la memoria y el cuidado colectivo.</p>
+        <p class="copy"><em>Porque un territorio no es solo el lugar donde vivimos,</em> también son las personas, las historias y los lazos que construimos con él.</p>
+        <div class="cta-row">
+          <!-- Cuando exista el link del tráiler, pegarlo en data-url (ej: data-url="https://youtu.be/...") -->
+          <button type="button" style="font-size: clamp(16px, 1.1vw, 24px);" class="bubble bubble--left bubble--btn" id="btn-trailer" data-url="">Ver el Trailer</button>
+         
+          <a class="btn-sponsor btn-sponsor--proyecto" href="#contacto" data-interes="Me interesa ser sponsor">¡Quiero ser sponsor!</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 CONTACTO ============ -->
+    <section class="section section--dark section--contact" id="contacto">
+      <p class="eyebrow"><span>03</span> Contacto</p>
+      <div class="grid grid--contact">
+        <div class="contact__left">
+          <img class="sumate" src="img/sumatesinfondo.png" alt="">
+            <!--<h2 class="display"> <br> <span class="o"></span> <br></h2>-->
+          <p class="contact__lead">Si tu marca, empresa u organización conecta con esta mirada, nos encantaría conversar.</p>
+          <p class="contact__note">Toda colaboración suma a que el proyecto pueda terminarse, circular y encontrarse con su público.</p>
+
+          <ul class="social" aria-label="Redes y contacto">
+            <li><a class="icon-btn" href="https://www.facebook.com/profile.php?id=61596789574122" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22h3.1z"/></svg></a></li>
+            <li><a class="icon-btn" href="mailto:unasenal26@gmail.com" aria-label="Escribinos por mail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7M3.5 18l6-6M20.5 18l-6-6"/></svg></a></li>
+            <li><a class="icon-btn" href="https://www.instagram.com/unasenal__/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.1" cy="6.9" r=".9" fill="currentColor" stroke="none"/></svg></a></li>
+            <li><a class="icon-btn" href="https://wa.me/qr/3P2L4PY54YEVA1?s=v" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3.8 20.2l1.2-4.3A8.4 8.4 0 1 1 8.3 19l-4.5 1.2z"/><path d="M9.2 8.4c.3-.5.7-.5 1-.2l.7 1.4c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.6 2.1 2.8 2.7l.6-.6c.2-.2.4-.3.7-.1l1.4.7c.4.2.4.6.1 1-.5.8-1.4 1-2.3.8-2.7-.7-4.7-2.8-5.3-5.3-.1-.6 0-1.2.4-1.7z" fill="currentColor" stroke="none"/></svg></a></li>
+          </ul>
+
+        </div>
+
+        <form class="form" id="form" action="https://formsubmit.co/unasenal26@gmail.com" method="POST" novalidate>
+          <div class="field">
+            <input type="text" name="nombre" id="f-nombre" placeholder="¿Cómo te llamás?" autocomplete="name" required aria-label="¿Cómo te llamás?">
+          </div>
+          <div class="field">
+            <input type="text" name="empresa" id="f-empresa" placeholder="Nombre de tu empresa / organización" autocomplete="organization" aria-label="Nombre de tu empresa o organización">
+          </div>
+          <div class="field">
+            <input type="email" name="email" id="f-email" placeholder="nombre@correo.com" autocomplete="email" required aria-label="Tu correo electrónico">
+          </div>
+          <div class="field field--select">
+            <label for="f-interes">¿Cómo te gustaría acompañarnos?</label>
+            <div class="select-wrap">
+              <select name="interes" id="f-interes">
+                <option>Me interesa ser sponsor</option>
+                <option>Quiero conocer la propuesta</option>
+                <option>Quiero colaborar de otra manera</option>
+              </select>
+              <svg viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l10 10L22 2"/></svg>
+            </div>
+          </div>
+          <div class="field field--area">
+            <textarea name="mensaje" id="f-mensaje" rows="2" placeholder="Contanos un poquito más… (opcional)" aria-label="Contanos un poquito más (opcional)"></textarea>
+          </div>
+
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <input type="hidden" name="_subject" value="Nuevo contacto desde la web de Una Señal">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+
+          <div class="form__actions">
+            <button type="submit" class="bubble bubble--left bubble--btn bubble--send" id="send">Enviar formulario</button>
+            <p class="form__status" id="status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+<!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <img class="footer__logos" src="img/logos-pie.png" alt="Facultad de Artes, Universidad Nacional de La Plata, 3D Diseño 3 Cátedra Naranja" loading="lazy">
+    <div class="footer__legal">
+      <p>© 2026 Una Señal. Todos los derechos reservados.</p>
+      <p>Dirigida y guionada por Nina Selene Ortega.</p>
+    </div>
+  </footer>
+
+
+  <!-- ============ BOTONES FLOTANTES ============ -->
+  <div class="fab" id="fab">
+    <a class="icon-btn" href="#inicio" aria-label="Volver arriba">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5.5 11.5L12 5l6.5 6.5"/></svg>
+    </a>
+    <a class="icon-btn" href="https://wa.me/qr/3P2L4PY54YEVA1?s=v" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3.8 20.2l1.2-4.3A8.4 8.4 0 1 1 8.3 19l-4.5 1.2z"/><path d="M9.2 8.4c.3-.5.7-.5 1-.2l.7 1.4c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.6 2.1 2.8 2.7l.6-.6c.2-.2.4-.3.7-.1l1.4.7c.4.2.4.6.1 1-.5.8-1.4 1-2.3.8-2.7-.7-4.7-2.8-5.3-5.3-.1-.6 0-1.2.4-1.7z" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
